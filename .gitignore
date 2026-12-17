@@ -1,0 +1,14 @@
+# Ansible temporary files
+*.retry
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Sensitive files
+*.pem
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
